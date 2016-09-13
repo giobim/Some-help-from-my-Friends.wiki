@@ -1,2 +1,2 @@
 # Welcome to the Some-help-from-my-Friends wiki!
-## Generating
+## [[Generating an SSH key]]
