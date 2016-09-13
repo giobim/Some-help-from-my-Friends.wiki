@@ -21,4 +21,4 @@ Enter same passphrase again: [Type passphrase again]
 ```
 
 ## Adding your SSH key to the ssh-agent
-Before adding a new SSH key to the ssh-agent, you should have [[checked for existing SSH keys|]] and [[generated a new SSH key|Generating a new SSH key and adding it to the ssh agent]].
+Before adding a new SSH key to the ssh-agent, you should have [[checked for existing SSH keys|Checking for existing SSH keys]] and [[generated a new SSH key|Generating a new SSH key and adding it to the ssh agent]].
