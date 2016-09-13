@@ -3,8 +3,8 @@ To configure your Login-Node account to use your new (or existing) SSH key, you'
 
 Before adding a new SSH key to your Login-Node account, you should have:
 
-* 
-* 
+* [[Checked for existing SSH keys|Checking for existing SSH keys]] and 
+* [[Generated a new SSH key|Generating a new SSH key and adding it to the ssh agent]].
 
 Now, if it is your first time you are configuring your Login-Node account then you'll need to send your Public RSA Key `id_rsa.pub` to your Sysadmin.
 
