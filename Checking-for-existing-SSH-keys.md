@@ -13,6 +13,6 @@ $ ls -al ~/.ssh
 -rw-r--r--  1 auser auser 2507 Aug  4 08:41 known_hosts
 $
 ```
-If you don't have an existing public and private key pair, or don't wish to use any that are available to connect to your Login-Node account, then [[generate a new SSH key|Generate a new SSH key]].
+If you don't have an existing public and private key pair, or don't wish to use any that are available to connect to your Login-Node account, then [[generate a new SSH key|Generating a new SSH key and adding it to the ssh-agent]].
 
-If you see an existing public and private key pair listed (for example id_rsa.pub and id_rsa) that you would like to use to connect to your Login-Node account, you can [[add your SSH key to the ssh-agent|Add your SSH key to the ssh-agent]].
+If you see an existing public and private key pair listed (for example id_rsa.pub and id_rsa) that you would like to use to connect to your Login-Node account, you can [[add your SSH key to the ssh-agent|Generating a new SSH key and adding it to the ssh-agent]].
