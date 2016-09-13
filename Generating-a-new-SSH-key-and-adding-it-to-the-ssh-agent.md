@@ -1,9 +1,24 @@
 After you've checked for existing SSH keys, you can generate a new SSH key to use for authentication, then add it to the ssh-agent.
 
 9. Open a shell.
-9. Paste the text below, substituting in your email address.
+9. Paste the text below, substituting in your short name in the email address.
  
-```bash
-$ 
+```shell
+$ ssh-keygen -t rsa -b 4096 -C "your_email_short@zhaw.ch"
+# Creates a new ssh key, using the provided email as a label
+Generating public/private rsa key pair.
 ```
-9. Well
+9. When you're prompted to "Enter a file in which to save the key," press Enter. This accepts the default file location.
+
+```shell
+Enter a file in which to save the key (/Users/you/.ssh/id_rsa): [Press enter]
+```
+9. At the prompt, type a secure passphrase. For more information, see "[[Working with SSH key passphrases]]".
+
+```shell
+Enter passphrase (empty for no passphrase): [Type a passphrase]
+Enter same passphrase again: [Type passphrase again]
+```
+
+## Adding your SSH key to the ssh-agent
+Before adding a new SSH key to the ssh-agent, you should have [[checked for existing SSH keys|]] and [[generated a new SSH key|Generating a new SSH key and adding it to the ssh agent]].
