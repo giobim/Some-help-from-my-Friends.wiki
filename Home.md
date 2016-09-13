@@ -1,1 +1,2 @@
-Welcome to the Some-help-from-my-Friends wiki!
+# Welcome to the Some-help-from-my-Friends wiki!
+## Generating
