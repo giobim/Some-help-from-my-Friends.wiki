@@ -29,4 +29,5 @@ RSA key fingerprint is nThbg6kXUpJWGl7E1IGOCspRomTxdCARLviKw6E5SY8.
 Are you sure you want to continue connecting (yes/no)?
 ```
 9. Verify that the fingerprint in the message you see matches the following message, then type yes
-
+9. If you see a message that contains "access denied," see "Error: Permission denied (publickey)". You can read [[these instructions for diagnosing the issue|Error: Permission denied (publickey)]].
+ 
