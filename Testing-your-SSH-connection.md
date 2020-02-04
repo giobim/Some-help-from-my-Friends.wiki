@@ -4,7 +4,7 @@ Before testing your SSH connection, you should have:
 
 * [[Checked for existing keys.|Checking for existing SSH keys]]
 * [[Generated a new SSH Key, and|Generating a new SSH key and adding it to the ssh-agent]]
-* [[Added the generatad SSH key to your Login-Node account]]
+* [[Added the generated SSH key to node login-node account|Adding a new SSH key to your Login-Node account]]
 
 When you test your connection, you'll need to authenticate this action using your password, which is the SSH key passphrase you created earlier. For more information on working with SSH key passphrases, see "[[Working with SSH key passphrases]]".
 
