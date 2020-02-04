@@ -7,4 +7,4 @@
 - [[Working with SSH key passphrases]]
 - [[Handling Exceptions|Error: Permission denied (publickey)]]
 #### Windows
-- [[Linux helps for development under Windows|Windows: Installing WSL feature]]
+- [[A little help from Linux under Windows|Windows: Installing WSL feature]]
