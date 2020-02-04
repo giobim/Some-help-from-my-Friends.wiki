@@ -2,7 +2,7 @@
 
 ### :coffee: A place to share Knowledge
 
-**This wiki** is a great for **Notetaking or Personal Knowledge Management (PKM)** 
+**Github wiki** is a great for **Notetaking or Personal Knowledge Management (PKM)** 
 
 - knowledge/expertise/tips/tricks for my job
 - temporary memo/notes

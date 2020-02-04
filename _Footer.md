@@ -18,6 +18,3 @@
 Giovanni Binda
 
 Other contributors are welcome!
-
-* * *
-Updated by Giovanni Binda (Feb 2020)
