@@ -1,5 +1,5 @@
 
-## Windows Subsystem for Linux Installation Guide for Windows 10
+This is the Windows Subsystem for Linux Installation Guide for Windows 10.
 
 Before installing any Linux distros for WSL, you must ensure that the "Windows Subsystem for Linux" optional feature is enabled:
 

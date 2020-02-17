@@ -22,5 +22,5 @@ To generate an SSH key pair on Windows using the PuTTYgen program:
 10. Open a text editor and paste the characters, just as you copied them. Start at the first character in the text editor, and do not insert any line breaks.
 11. Save the text file in the same folder where you saved the private key, using the .pub extension to indicate that the file contains a public key.
 12. If you or others are going to use an SSH client that requires the OpenSSH format for private keys (such as the ssh utility on Linux), export the private key:
-    a) On the Conversions menu, choose Export OpenSSH key.
-    b) Save the private key in OpenSSH format in the same folder where you saved the private key in .ppk format, using an extension such as .openssh to indicate the file's content.
+    - On the Conversions menu, choose Export OpenSSH key.
+    - Save the private key in OpenSSH format in the same folder where you saved the private key in .ppk format, using an extension such as .openssh to indicate the file's content.
