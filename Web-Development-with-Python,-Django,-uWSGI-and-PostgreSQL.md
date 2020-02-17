@@ -8,7 +8,7 @@ A linux system (Ubuntu 18.04 LTS) native or using Windows Subsystem Linux featur
 
 Install the virtualenv, I show a procedure here under `Ubuntu` using `virtualenvwrapper` and set up the local environment for the user:  
 
->$ sudo apt install python3 python-pip3
+>$ sudo apt install python3 python-pip3 build-essential cmake
 
 >$ sudo pip3 install virtualenvwrapper
 
@@ -74,13 +74,15 @@ Set up an python virtual environment for django developemnt:
 
 > (django) $ python manage.py runserver
 
-Test the application by opening your browser at http://localhost:8000/admin, i.e. log into admin with the username and password you userd for the superuser, when you are finished go back to your shell and hit Ctrl-C.
+Test the application by opening your browser at http://localhost:8000/.
+![](img/django-default.png)
+
+Test http://localhost:8000/admin, i.e. log into admin with the username and password you userd for the superuser, when you are finished go back to your shell and hit Ctrl-C.
+![](img/django-admin.png)
 
 ## Set up uWSGI
 
-Install `uWSGI` in the same django development environment:
-
->(django) $ pip3 install django uwsgi
+We use `uWSGI` from the same django development environment.
 
 Note that `uWSGI` is a full fledged http server that can and does work well on its own. I've used it in this capacity several times and it works great. If you need super high throughput for static content, then you have the option of sticking nginx in front of your `uWSGI server`. When you do, they will communicate over a low level protocol known as uwsgi.
 See the [Going into production](#going-into-production) chapter to configure Nginx in front of uWSGI.
@@ -124,29 +126,31 @@ WSGI app 0 (mountpoint='') ready in 0 seconds on interpreter 0x248e830 pid: 2096
 spawned uWSGI worker 1 (and the only) (pid: 20960, cores: 1)
 ```
 
+> Note: Under Windows, the firewall will kick-in if it is activated and shows a dialog, set the flags as you wish.
+![](img/uwsgi-firewall-dialog.png)
+
 You can now open http://localhost:8000 in your browser.
 
-If you edit a file then the framework will try to compile and active your code automatically, so always have an eye on the terminal to see for any compilation errors. 
+If you edit a file then the framework will try to compile and active your code automatically, so always have an eye on the terminal to see for any compilation errors.
+
+Hit `Ctrl-C` when fishied testing ....
 
 #### Exit or switch between dev environments
 
 You can switch between python virtual dev environment issuing:
 
-> (django) $ workon otherenv
+>(django) $ workon otherenv
 
-```console
-(otherenv) $  
-```
+>(otherenv) $  
+
 
 Deactivate the presend environment:
 
-> (otherenv) $ deactivate
+>(otherenv) $ deactivate
 
-```console
-$ 
-```
+>$ 
 
-less than 15 minutes, not bad for a start ... 
+Less than 15 minutes, not bad for a start ... 
 
 ## Install PostgreSQL (optional)
 
@@ -171,6 +175,21 @@ Start the server (under WSL):
 ```console
  * Starting PostgreSQL 9.5 database server                                                             [ OK ]
  ```
+
+Note: This will not survive the restart of the Windows machine, you will have to execute `sudo service postgresql start` every time you start a WSL session. We could create a `start_serv.sh` that do this automatically if the DB service isn't started already, i.e.
+
+```bash
+#!/bin/bash
+
+DB_STATUS=$(service postgresql status| cut -f4 -d' ')
+if [ $DB_STATUS != 'online' ] ; then
+        sudo service postgresql start
+else
+        echo 'Postgresql already Listening...'
+fi
+uwsgi --static-map /static=$PWD/static --http :8000 \
+--module mysite.wsgi
+```
 
 Change Password of Postgres User
 
