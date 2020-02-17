@@ -18,5 +18,5 @@
 
 ####  Developement Tasks
 
-- [[Source Control Management (SCM) and GIT]]
-- [[Development with VS Code and WSL]]
+- [[Source Control Management (SCM) with GIT, VS Code and WSL|SCM with GIT, VS Code and WSL]]
+- [[Software Development with VS Code and WSL|Development with VS Code and WSL]]
