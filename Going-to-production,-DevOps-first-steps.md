@@ -6,7 +6,7 @@ DevOps is a set of practices that combines software development (Dev) and inform
 Here are the common steps:
 
 1. Develop Software
-2. Create and adapt deployment and produciton configurations
+2. Create and adapt deployment and production configurations
 3. Push your changes to GIT
 4. Execute the CI pipeline
 5. Execute the CD pipeline if CI step is successful
