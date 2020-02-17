@@ -14,7 +14,7 @@ Here are the common steps:
 
 Modern web applications have higher user expectations and greater demands than ever before. Today's web apps are expected to be available 24/7 from anywhere in the world, and usable from virtually any device or screen size. Web applications must be secure, flexible, and scalable to meet spikes in demand. Increasingly, complex scenarios should be handled by rich user experiences built on the client using JavaScript, and communicating efficiently through web APIs.
 
-![The Big Picture](./img/production-picture.png)
+![The Big Picture](img/production-picture.png)
 **Figure 1. The big picture of a modern web application service**
 
 That's all Folks!
