@@ -12,9 +12,9 @@
 #### Development under Windows 
 
 - [[A little help from Linux under Windows|Windows: Installing WSL feature]]
-- [[Part 1. Simple and powerful way to develop 3-tiers applications|Installing VSCode and its WSL Extension]]
-- [[Part 2. Simple and powerful way to develop 3-tiers applications|Web Development with Python, Django, uWSGI and PostgreSQL]]
-- [[Part 3. Simple and powerful way to develop 3-tiers applications|Going to production, DevOps first steps]]
+- [[Simple, but powerful way, to develop 3-Tiers Web Applications, Part 1.|Installing VSCode and its WSL Extension]]
+- [[Simple, but powerful way, to develop 3-Tiers Web Applications, Part 2.|Web Development with Python, Django, uWSGI and PostgreSQL]]
+- [[Simple, but powerful way, to develop 3-Tiers Web Applications, Part 3.|Going to production, DevOps first steps]]
 
 ####  Developement Tasks
 

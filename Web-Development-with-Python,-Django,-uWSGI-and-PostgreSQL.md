@@ -1,8 +1,6 @@
-# Web Development with Python, Django, uWSGI and PostgreSQL
+In **Part 1**, we will prepare our linux (native or WSL) runtime for **Simple, but powerful way, to develop 3-Tiers Web Applications**.
 
-Giovanni Binda, <giovanni.binda@versatile.ch>
-
-## Pre-requesites
+## Prerequesites
 
 A linux system (Ubuntu 18.04 LTS) native or using Windows Subsystem Linux feature [[Windows: Installing WSL feature]].
 

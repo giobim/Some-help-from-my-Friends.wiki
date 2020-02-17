@@ -1,4 +1,4 @@
-In **Part 2**, we will detailled the setup of `VS Code`,  for developing 3-Tiers applications with Linux and in particular, for users of `MS Windows OS`.
+In **Part 1**, we will detailled the setup of `VS Code`,  for developing 3-Tiers applications with Linux and in particular, for users of `MS Windows OS`.
 
 ## Windows as a developer machine
 

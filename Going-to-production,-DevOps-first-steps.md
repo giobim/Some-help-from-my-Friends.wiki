@@ -1,5 +1,5 @@
 
-In the **Part 3**, we are going into production and DevOps for 3-Tiers Web Applications.
+In **Part 3**, we are going into production and DevOps for 3-Tiers Web Applications.
 
 DevOps is a set of practices that combines software development (Dev) and information-technology operations (Ops) which aims to shorten the systems development life cycle and provide continuous delivery with high software quality.
 
