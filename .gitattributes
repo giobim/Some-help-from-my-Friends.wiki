@@ -1,4 +1,6 @@
 * text=auto eol=lf
 *.{cmd,[cC][mM][dD]} text eol=crlf
 *.{bat,[bB][aA][tT]} text eol=crlf
-*.{jpg,jpeg,png} binary
+*.{jpg,[jJ],[pP],[gG]} binary
+*.{jpeg,[jJ],[pP],[eE],[gG]} binary
+*.{png,[pP],[nN],[gG]} binary
